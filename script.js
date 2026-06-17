@@ -141,24 +141,5 @@ todoList.addEventListener('click', (e) => {
 })
 
 
-// const input = document.querySelector("#name");
 
-/*
-input.value
--------------
-Returns the CURRENT value inside the input.
-Changes whenever the user types.
-*/
-
-// console.log(input.value);
-
-/*
-input.getAttribute("value")
----------------------------
-Returns the original value attribute
-written in the HTML.
-Does NOT change when the user types.
-*/
-
-// console.log(input.getAttribute("value"));
 
