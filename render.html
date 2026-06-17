@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Render Tree</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="renderFlow">
+        <h2>Browser Rendering Process</h2>
+
+        <div class="step">HTML</div>
+        <div class="arrow">↓</div>
+
+        <div class="step">Parsing</div>
+        <div class="arrow">↓</div>
+
+        <div class="step">Tokenization</div>
+        <div class="arrow">↓</div>
+
+        <div class="step">DOM Tree</div>
+
+        <div class="plus">+</div>
+
+        <div class="step">CSS</div>
+        <div class="arrow">↓</div>
+
+        <div class="step">CSSOM Tree</div>
+
+        <div class="arrow">↓</div>
+
+        <div class="step highlight">
+            DOM Tree + CSSOM Tree
+        </div>
+
+        <div class="arrow">↓</div>
+
+        <div class="step render">
+            Render Tree
+        </div>
+    </section>
+</body>
+
+</html>
